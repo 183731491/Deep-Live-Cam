@@ -1,0 +1,22 @@
+[project]
+name = "deep-live-cam"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "basicsr",
+    "customtkinter>=5.2.2",
+    "cv2-enumerate-cameras>=1.2.2",
+    "gfpgan",
+    "insightface>=0.7.3",
+    "onnxruntime-gpu>=1.22.0",
+    "opencv-python>=4.12.0.88",
+    "pygrabber>=0.2",
+    "torch",
+]
+
+[tool.uv.sources]
+basicsr = { git = "https://github.com/xinntao/BasicSR.git", rev = "master" }
+gfpgan = { git = "https://github.com/TencentARC/GFPGAN.git", rev = "master" }
+torch = { path = "thirdpackages/torch-2.7.1+cu128-cp310-cp310-win_amd64.whl" }
